@@ -36,7 +36,7 @@ The architecture folds two traditions into one silhouette:
 | **Objects** | 2,299 in the `.blend`; 2,264 static objects fused into one mesh for the web |
 | **Geometry** | 633,716 triangles; 64 material primitives; 2.38 MB mesh-opt compressed GLB |
 | **Mice** | 59 stylised pilgrims + 24 golden cult mice |
-| **Materials** | 75 in Blender / 68 exported — **zero image textures**, all flat PBR colour plus geometry |
+| **Materials** | 68 materials — **zero image textures**, all flat PBR colour plus geometry |
 | **Lighting** | Cycles study renders (72 samples, AgX) + a matching real-time rig in Three.js |
 
 ### Inside the Blender scene
