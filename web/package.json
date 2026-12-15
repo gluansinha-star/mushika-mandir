@@ -1,0 +1,21 @@
+{
+  "name": "mushika-mandir-web",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Web viewer for Mushika Mandir — The Mouse Cathedral (Three.js r187)",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node serve.mjs",
+    "optimize:glb": "gltf-transform optimize ../build/mushika-raw.glb ../docs/assets/mushika-mandir.glb --compress meshopt --join false --flatten false --instance false --simplify false --palette false --texture-compress false",
+    "qa": "node qa.mjs"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@gltf-transform/cli": "^4.5.1",
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.66.0"
+  }
+}

@@ -1,0 +1,17 @@
+# Build intermediates
+/build/
+web/node_modules/
+blender/__pycache__/
+*.blend1
+
+# Local QA captures & work-in-progress renders
+/renders/qa*
+/renders/quick*
+/renders/test*
+/renders/build_log.txt
+/renders/export_log.txt
+/renders/mushika_*_quick.png
+
+# OS noise
+.DS_Store
+Thumbs.db
