@@ -6,6 +6,7 @@ blender/__pycache__/
 
 # Local QA captures & work-in-progress renders
 /renders/qa*
+/renders/live*
 /renders/quick*
 /renders/test*
 /renders/build_log.txt
